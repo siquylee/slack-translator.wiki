@@ -1,6 +1,6 @@
 Slack Translator aims at minimizing miscommunication and missteps while working multilingual in Slack. You can now translate text easily in one of three ways:
 
-* Use the `/tl` command. The syntax is `/tl [lang] [text]` Where [lang] is equal to a language code such as `de`, `vi`, `ja`, `es`. <https://github.com/siquylee/slack-translator/wiki|Click here> to see the full list of language codes. The source text doesn't have to be English, the app will attempt to auto-detect the source language. There is a 2000 character limit per command.
+* Use the `/tl` command. The syntax is `/tl [lang] [text]` Where [lang] is equal to a language code such as `de`, `vi`, `ja`, `es`. The source text doesn't have to be English, the app will attempt to auto-detect the source language. There is a 2000 character limit per command.
 * Or use `Translate` action from the actions menu for any Slack messages
 * Or enter `/tl` and the app shows a dialog with fields to select target language and enter your text.
 
