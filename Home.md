@@ -4,6 +4,8 @@ Slack Translator aims at minimizing miscommunication and missteps while working 
 * Or use `Translate` action from the actions menu for any Slack messages
 * Or enter `/tl` and the app shows a dialog with fields to select target language and enter your text.
 
+**Slack Translator is free & open source (MIT license)**
+
 # Installation
 
 <a href="https://slack.com/oauth/authorize?client_id=460437435316.460780237971&scope=commands,bot"><img alt="Add to Slack" height="40" width="139" src="https://platform.slack-edge.com/img/add_to_slack.png" srcset="https://platform.slack-edge.com/img/add_to_slack.png 1x, https://platform.slack-edge.com/img/add_to_slack@2x.png 2x" /></a>
